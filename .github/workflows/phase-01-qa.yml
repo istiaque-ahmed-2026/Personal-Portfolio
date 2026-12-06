@@ -15,8 +15,7 @@ jobs:
           persist-credentials: false
       - name: Install and build
         run: |
-          npm install
-          npm install --no-save @playwright/test@1.56.1 axe-core@4.11.1
+          npm ci
           npx playwright install --with-deps chromium
           npm audit --audit-level=moderate
           npm run typecheck
@@ -31,8 +30,8 @@ jobs:
         if: success()
         run: |
           export CHROME_PATH="$(node -e 'console.log(require("@playwright/test").chromium.executablePath())')"
-          npx --yes lighthouse@12.8.2 http://localhost:3000/ --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" --output=json --output-path=qa-artifacts/lighthouse-mobile.json --quiet
-          npx --yes lighthouse@12.8.2 http://localhost:3000/ --preset=desktop --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" --output=json --output-path=qa-artifacts/lighthouse-desktop.json --quiet
+          npx --no-install lighthouse http://localhost:3000/ --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" --output=json --output-path=qa-artifacts/lighthouse-mobile.json --quiet
+          npx --no-install lighthouse http://localhost:3000/ --preset=desktop --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" --output=json --output-path=qa-artifacts/lighthouse-desktop.json --quiet
           node scripts/lighthouse-summary.mjs
       - name: Store browser screenshots for review
         if: always()

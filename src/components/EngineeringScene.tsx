@@ -38,7 +38,7 @@ const sample = [
 ];
 export function CodeEditor() {
   return <details className="code-editor">
-    <summary><span className="window-lights" aria-hidden="true">● ● ●</span><strong>istiaque.py</strong><span>View code</span></summary>
+    <summary><span className="window-lights" aria-hidden="true">● ● ●</span><strong>istiaque.py</strong><span className="editor-toggle">View code</span><code className="editor-preview"><b>class</b> IstiaqueAhmed:<br/>&nbsp;&nbsp;&nbsp;&nbsp;major = <em>"Data Science"</em></code></summary>
     <pre><code>{sample.map((line,i)=><span className="code-line" key={i} style={{animationDelay:i*0.08+"s"}}><i aria-hidden="true">{i+1}</i>{line.split(/("[^"]*"|\b(?:class|def|return|if|print)\b)/).map((part,j)=><span key={j} className={part.startsWith('"')?"string":/^(class|def|return|if|print)$/.test(part)?"keyword":undefined}>{part}</span>)}{"\n"}</span>)}</code></pre>
     <div className="terminal-output"><small>Illustrative terminal output</small><code>$ python istiaque.py<br/>Useful software</code></div>
   </details>;

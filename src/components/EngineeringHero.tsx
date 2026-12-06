@@ -12,6 +12,8 @@ const destinations = [
   ["/playground", "⌁", "Engineering Lab", "Interactive CSE simulations"],
 ];
 
+function Arrow(){return <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5"><path d="M3 13L13 3M4 3h9v9"/></svg>}
+
 export function EngineeringHero() {
   return <>
     <section className="engineering-hero">
@@ -27,10 +29,10 @@ export function EngineeringHero() {
         <div className="profile-nodes">{areas.map(([title,detail])=><div key={title}><strong>{title}</strong><small>{detail}</small></div>)}</div>
         <figcaption>Computer Science Student / Data Science</figcaption>
       </figure>
-      <div className="hero-actions actions"><Link className="button primary" href="/projects">Explore my work ↗</Link><Link className="button secondary" href="/about">About me</Link><Link className="text-link" href="/research">Research Lab ↗</Link></div>
+      <div className="hero-actions actions"><Link className="button primary" href="/projects">Explore my work <Arrow/></Link><Link className="button secondary" href="/about">About me</Link><Link className="text-link" href="/research">Research Lab <Arrow/></Link></div>
       <CodeEditor/>
     </section>
-    <div className="destinations">{destinations.map(([url,icon,title,detail])=><Link key={url} href={url}><span className="destination-icon" aria-hidden="true">{icon}</span><div><strong>{title}</strong><small>{detail}</small></div><span aria-hidden="true">↗</span></Link>)}</div>
+    <div className="destinations">{destinations.map(([url,icon,title,detail])=><Link key={url} href={url}><span className="destination-icon" aria-hidden="true">{icon}</span><div><strong>{title}</strong><small>{detail}</small></div><span aria-hidden="true"><Arrow/></span></Link>)}</div>
     <div className="interest-links"><Link href="/research/computer-vision">Computer Vision</Link><Link href="/research/ai-for-sustainability">AI for Sustainability</Link><Link href="/education">Phitron AI/ML Batch 2 · Thesis Track in progress</Link></div>
   </>;
 }
