@@ -32,3 +32,6 @@ See [Design and motion updates](docs/phase-02.md). Theme and motion preferences 
 
 ## Phase 03
 See [Research & engineering](docs/phase-03.md). Project case studies are maintained in `src/data/engineering.ts`; the educational playground is at `/playground`. Use public evidence only when updating research entries.
+
+## Phase 04
+See [Personal branding and CSE theme](docs/phase-04.md). Portrait: `public/images/portrait.webp`; public links: `src/data/content.ts`. Developer theme and motion preferences are stored locally.

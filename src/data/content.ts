@@ -1,4 +1,4 @@
-export const links={GitHub:"https://github.com/istiaque-ahmed-2026",LinkedIn:"https://www.linkedin.com/in/istiaque-ahmed-rohit/",YouTube:"https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg",Instagram:"https://www.instagram.com/zero_days_code/"};
+export const links={GitHub:"https://github.com/istiaque-ahmed-2026",LinkedIn:"https://www.linkedin.com/in/istiaque-ahmed-rohit/",YouTube:"https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg",Instagram:"https://www.instagram.com/zero_days_code/",Facebook:"https://www.facebook.com/istiaquerohit713"};
 export type Project={slug:string;name:string;summary:string;description:string;tech:string[];features:string[];limit:string;symbol:string;demo?:string;source?:string};
 const repo=links.GitHub+"/Projects-2026/tree/main/";
 export const projects:Project[]=[
@@ -11,4 +11,4 @@ export const research=[{slug:"computer-vision",title:"Computer Vision",descripti
 export const education=[["AI Programming with Python","Completed"],["Machine Learning","Completed"],["Deep Learning","Completed"],["Advanced Deep Learning","Completed"],["Thesis Track","In progress"]];
 export const skills=[["Programming","Python · C · C++ · Java · RISC-V Assembly"],["Artificial intelligence","Machine Learning · Deep Learning · Computer Vision"],["Web & databases","HTML · CSS · JavaScript · SQL"],["Development tools","Git · GitHub · Linux · Vercel"],["Hardware fundamentals","Microprocessors · Microcontrollers"],["Education & creation","Canva · YouTube SEO · Educational content"]];
 export const videos=[["CSE questions and answers · Part 6","https://www.youtube.com/watch?v=OBxLPOzUDv0"],["Using ChatGPT for everyday expense tracking","https://www.youtube.com/watch?v=P3XPik_Song"],["CSE questions and answers · Part 5","https://www.youtube.com/watch?v=hRoK-FbcAJ4"]];
-export const routes=["","projects","research","about","education","academic","creator","contact","playground",...projects.map(p=>"projects/"+p.slug),...research.map(p=>"research/"+p.slug)];
+export const routes=["","projects","research","about","education","academic","creator","contact","playground","journal",...projects.map(p=>"projects/"+p.slug),...research.map(p=>"research/"+p.slug)];
