@@ -1,3 +1,4 @@
+import {Circuits,CodeEditor} from "./EngineeringScene";
 import Link from "next/link";
 import { Portrait } from "./Personal";
 
@@ -14,7 +15,7 @@ const destinations = [
 export function EngineeringHero() {
   return <>
     <section className="engineering-hero">
-      <div className="hero-introduction">
+      <Circuits/><div className="hero-introduction">
         <p className="technical-label">Computer Science &amp; Engineering</p>
         <p className="hero-name">Istiaque Ahmed</p>
         <h1>Engineering<br/><em>the future.</em></h1>
@@ -27,6 +28,7 @@ export function EngineeringHero() {
         <figcaption>Computer Science Student / Data Science</figcaption>
       </figure>
       <div className="hero-actions actions"><Link className="button primary" href="/projects">Explore my work ↗</Link><Link className="button secondary" href="/about">About me</Link><Link className="text-link" href="/research">Research Lab ↗</Link></div>
+      <CodeEditor/>
     </section>
     <div className="destinations">{destinations.map(([url,icon,title,detail])=><Link key={url} href={url}><span className="destination-icon" aria-hidden="true">{icon}</span><div><strong>{title}</strong><small>{detail}</small></div><span aria-hidden="true">↗</span></Link>)}</div>
     <div className="interest-links"><Link href="/research/computer-vision">Computer Vision</Link><Link href="/research/ai-for-sustainability">AI for Sustainability</Link><Link href="/education">Phitron AI/ML Batch 2 · Thesis Track in progress</Link></div>
