@@ -22,7 +22,7 @@ export function EngineeringHero() {
         <p className="hero-name">Istiaque Ahmed</p>
         <h1>Engineering<br/><em>the future.</em></h1>
         <strong className="disciplines">Software Development · AI · Data Science</strong>
-        <p className="hero-description">CSE undergraduate at ULAB, majoring in Data Science. I build useful software, explore AI and machine learning, and share what I learn.</p>
+        <p className="hero-description">I turn ideas into working software and explore how AI can address real-world problems. I’m studying CSE at ULAB with a major in Data Science.</p>
       </div>
       <figure className="profile-interface">
         <div className="profile-frame"><Portrait/></div>
