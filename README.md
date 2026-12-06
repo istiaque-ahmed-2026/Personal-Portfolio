@@ -24,3 +24,5 @@ The illustrated project UI previews are not genuine screenshots; replace with ap
 ## Phase 01 quality checks
 Production URL: https://istiaque-ahmed-portfolio.vercel.app
 Sitemap: /sitemap.xml; share image: /social-card.png. See [Phase 01 notes](docs/phase-01.md). Run browser checks using the QA workflow or `npm install --no-save @playwright/test@1.56.1`, `npx playwright install chromium`, `npm run build`, `npm run start`, and `node scripts/browser-qa.mjs` (default localhost:3000). Public demo screenshots are collected separately; review before publishing.
+
+Phase 01 scope: project screenshots and Git-linked automatic deployments deferred at owner's request. Deploy source to the existing Vercel project; GitHub remains the source of record. The QA workflow captures portfolio layout screenshots only for review.
