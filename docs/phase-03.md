@@ -1,0 +1,4 @@
+# Phase 03 — AI Research & Engineering
+Project case studies reference the individual public Projects-2026 READMEs. Workflow diagrams for live demos describe documented behavior, not audited architecture. Research and academic documentation roadmaps are explicitly proposed, not completed pipelines. The public research journal is a documentation framework; no invented metrics, publication or dataset are shown. University-Academic-Works README was not accessible at implementation time; no unverified link is published.
+
+The playground includes neural network topology, step-by-step bubble sort, FCFS/round-robin scheduling with all arrivals at zero, and a threshold-based linear classifier on synthetic points. All run locally without external models, API keys or data uploads. Tests cover route rendering, project search/filtering and each demo control across four viewports. Project screenshots and automatic Git integration remain deferred by owner request.

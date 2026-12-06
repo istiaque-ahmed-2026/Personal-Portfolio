@@ -29,3 +29,6 @@ Phase 01 scope: project screenshots and Git-linked automatic deployments deferre
 
 ## Phase 02
 See [Design and motion updates](docs/phase-02.md). Theme and motion preferences stay on the visitor's device. Manual Vercel deployment remains the production workflow.
+
+## Phase 03
+See [Research & engineering](docs/phase-03.md). Project case studies are maintained in `src/data/engineering.ts`; the educational playground is at `/playground`. Use public evidence only when updating research entries.
