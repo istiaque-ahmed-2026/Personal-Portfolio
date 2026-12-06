@@ -1,0 +1,2 @@
+# Design and motion
+Reference: selected Canva Page 04. Hero uses three columns, green headline, lavender torus, research panel; mobile stacks the content. Font Manrope. Motion uses Pages Router keyed content and AnimatePresence; reduced-motion users receive instant transitions. Three.js lazy-imports after initial render and suspends drawing offscreen. The WebGL fallback is a static SVG. Project illustrations are labeled. The color system is controlled with CSS custom properties.
