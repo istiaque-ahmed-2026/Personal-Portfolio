@@ -42,3 +42,12 @@ html[data-theme=developer] .project-visual{background:#34445b}html[data-theme=de
 @keyframes portrait-reveal{from{opacity:0;transform:translateY(12px) scale(.97)}to{opacity:1;transform:none}}@keyframes terminal-reveal{from{opacity:.3;transform:translateX(-5px)}to{opacity:1;transform:none}}@keyframes terminal-blink{50%{opacity:.1}}
 @media(max-width:760px){.brand-mark{display:none}.brand{min-width:44px}.header-tools{gap:6px}.portrait-stage{min-height:280px;max-height:355px;padding:15px 0}.portrait-stage .portrait-hero{width:min(65%,245px)}.portrait-orbit{inset:-20% 0}.social-strip{margin-left:0;margin-right:0}.social-strip .social-link{flex-basis:120px}.social-cards{grid-template-columns:1fr}.terminal-note{margin-left:0;margin-right:0}.search-panel{right:-50px}.repo-recent{grid-template-columns:1fr}}
 @media(max-width:360px){.site-header{gap:6px}.header-tools{gap:5px}.social-strip .social-link{flex-basis:114px;padding:8px}.terminal-note{font-size:12px}}
+
+/* Phase 05: quality and accessibility refinements, without redesign. */
+:root{--focus:#6650a4}html[data-theme=dark],html[data-theme=developer]{--focus:#bfc7ff}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.search-panel{max-height:calc(100dvh - 92px);overflow-y:auto}.search-results{overscroll-behavior:contain}.search-panel input:focus-visible{outline-offset:1px}.site-header .skip{z-index:100}
+.video-thumb{background:var(--lav)}.not-found{min-height:52vh}.illustration-label{font-size:11px}.gantt-block.P3{background:#365747}
+@media(max-width:360px){.search-panel{width:calc(100vw - 24px);right:-50px}.portrait-stage .portrait-hero{width:min(78%,235px)}}
+@media(prefers-reduced-motion:reduce){.terminal-caret{animation:none!important}.portrait-orbit .torus-fallback{transition:none}}
+@media print{.site-header,.footer-links,.terminal-note,.portrait-orbit,.coding-backdrop,.reading-progress,.actions,.motion-toggle{display:none!important}body{background:#fff!important;color:#193e31!important}main{min-height:0}.project-card,.plain-card{break-inside:avoid}}

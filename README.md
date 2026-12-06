@@ -35,3 +35,6 @@ See [Research & engineering](docs/phase-03.md). Project case studies are maintai
 
 ## Phase 04
 See [Personal branding and CSE theme](docs/phase-04.md). Portrait: `public/images/portrait.webp`; public links: `src/data/content.ts`. Developer theme and motion preferences are stored locally.
+
+## Phase 05
+See [Quality and maintenance](docs/phase-05.md). Automated Lighthouse and axe reports are stored with QA artifacts. Review test findings and use the documented release/rollback process.

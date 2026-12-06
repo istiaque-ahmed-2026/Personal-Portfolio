@@ -8,7 +8,7 @@ permissions:
 jobs:
   browser-qa:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
@@ -16,7 +16,7 @@ jobs:
       - name: Install and build
         run: |
           npm install
-          npm install --no-save @playwright/test@1.56.1
+          npm install --no-save @playwright/test@1.56.1 axe-core@4.11.1
           npx playwright install --with-deps chromium
           npm audit --audit-level=moderate
           npm run typecheck
@@ -26,6 +26,14 @@ jobs:
           npm run start > /tmp/portfolio-server.log 2>&1 &
           for i in $(seq 1 45); do curl --fail --silent http://localhost:3000/ > /dev/null && break; sleep 1; done
           node scripts/browser-qa.mjs
+          node scripts/quality-audit.mjs
+      - name: Lighthouse benchmark
+        if: success()
+        run: |
+          export CHROME_PATH="$(node -e 'console.log(require("@playwright/test").chromium.executablePath())')"
+          npx --yes lighthouse@12.8.2 http://localhost:3000/ --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" --output=json --output-path=qa-artifacts/lighthouse-mobile.json --quiet
+          npx --yes lighthouse@12.8.2 http://localhost:3000/ --preset=desktop --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" --output=json --output-path=qa-artifacts/lighthouse-desktop.json --quiet
+          node scripts/lighthouse-summary.mjs
       - name: Store browser screenshots for review
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
