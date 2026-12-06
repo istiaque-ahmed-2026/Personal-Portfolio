@@ -7,7 +7,7 @@ permissions:
   contents: read
 jobs:
   browser-qa:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
@@ -18,6 +18,7 @@ jobs:
           npm install
           npm install --no-save @playwright/test@1.56.1
           npx playwright install --with-deps chromium
+          npm audit --audit-level=high || true
           npm run typecheck
           npm run build
       - name: Start local server and test
