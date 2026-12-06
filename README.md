@@ -19,4 +19,8 @@ Edit the typed data in `src/data/content.ts` and commit. New project/research sl
 Import this GitHub repository into Vercel as a Next.js project, root directory repository root, production branch main. Default build command is npm run build. No database, authentication, paid APIs or secret environment variables required.
 
 ## Known limitations
-The illustrated project UI previews are not genuine screenshots; replace with approved real screenshots when available. The research project documentation and academic repository link are incomplete. YouTube values are a dated public snapshot; no fabricated live stats. GitHub fetch is public and rate-limited. No public resume or private contact information is included. No working contact form is claimed. Production domain-specific canonical and sitemap must be set after deployment. No Lighthouse results are claimed until measured.
+The illustrated project UI previews are not genuine screenshots; replace with approved real screenshots when available. The research project documentation and academic repository link are incomplete. YouTube values are a dated public snapshot; no fabricated live stats. GitHub fetch is public and rate-limited. No public resume or private contact information is included. No working contact form is claimed. No Lighthouse results are claimed until measured.
+
+## Phase 01 quality checks
+Production URL: https://istiaque-ahmed-portfolio.vercel.app
+Sitemap: /sitemap.xml; share image: /social-card.png. See [Phase 01 notes](docs/phase-01.md). Run browser checks using the QA workflow or `npm install --no-save @playwright/test@1.56.1`, `npx playwright install chromium`, `npm run build`, `npm run start`, and `node scripts/browser-qa.mjs` (default localhost:3000). Public demo screenshots are collected separately; review before publishing.

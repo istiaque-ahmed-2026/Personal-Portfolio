@@ -1,0 +1,38 @@
+name: Portfolio quality checks
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser-qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install and build
+        run: |
+          npm install
+          npm install --no-save @playwright/test@1.56.1
+          npx playwright install --with-deps chromium
+          npm run typecheck
+          npm run build
+      - name: Start local server and test
+        run: |
+          npm run start > /tmp/portfolio-server.log 2>&1 &
+          for i in $(seq 1 45); do curl --fail --silent http://localhost:3000/ > /dev/null && break; sleep 1; done
+          node scripts/browser-qa.mjs
+      - name: Capture public project previews
+        if: always()
+        continue-on-error: true
+        run: node scripts/capture-projects.mjs
+      - name: Store browser screenshots for review
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: portfolio-qa-screenshots
+          path: qa-artifacts/
+          retention-days: 7

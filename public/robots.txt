@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://istiaque-ahmed-portfolio.vercel.app/sitemap.xml
