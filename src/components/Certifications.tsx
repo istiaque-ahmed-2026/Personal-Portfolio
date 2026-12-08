@@ -12,16 +12,16 @@ export function Certifications(){
   <span className="eyebrow">Learning beyond the classroom</span>
   <h2 id="certifications-heading">Certifications &amp; Achievements</h2>
   <p className="credential-intro">Course certificates, competition participation and professional development.</p>
-  <div className="credential-summary"><span><strong>{credentials.length}</strong> credentials</span><span><strong>{credentialCategories.length}</strong> categories</span><span><strong>2024–26</strong> learning journey</span></div>
+  <p className="small">{credentials.length} credentials · {credentialCategories.length} categories · 2024–26</p>
   <div className="credential-filters" role="group" aria-label="Filter credentials">{["All",...credentialCategories].map(c=><button type="button" key={c} aria-pressed={category===c} onClick={()=>{setCategory(c);setExpanded(false)}}>{c}</button>)}</div>
   <p className="small" aria-live="polite">Showing {visible.length} of {matching.length} credentials</p>
   <div className="credential-grid">{visible.map(c=><article className="plain-card credential-card" key={c.title}>
     <div className="credential-top"><span className="credential-mark" aria-hidden="true">{c.issuer.split(" ").slice(0,2).map(w=>w[0]).join("")}</span><span className="credential-category">{c.category}</span></div>
     <h3>{c.title}</h3><p>{c.issuer}</p><time dateTime={c.issuedDate}>{dateLabel(c.issuedDate)}</time>
-    <details><summary>View details</summary><p>Listed in LinkedIn certifications. {c.credentialUrl?"Credential link available.":"Individual verification link not yet available."}</p>{c.certificateImage&&<a href={c.certificateImage}>View certificate image</a>}{c.credentialUrl&&<a href={c.credentialUrl} target="_blank" rel="noopener noreferrer">View credential ↗</a>}</details>
+    {(c.certificateImage||c.credentialUrl)&&<details><summary>View certificate</summary>{c.certificateImage&&<a href={c.certificateImage}>View certificate image</a>}{c.credentialUrl&&<a href={c.credentialUrl} target="_blank" rel="noopener noreferrer">View credential ↗</a>}</details>}
   </article>)}</div>
   {matching.length>4&&<button type="button" className="button secondary credential-more" aria-expanded={expanded} onClick={()=>setExpanded(v=>!v)}>{expanded?"Show fewer credentials":"View all "+matching.length+" credentials"}</button>}
-  <p className="small">Participation certificates are not competition wins. Original certificate images and individual verification links have not yet been supplied.</p>
+  <p className="small">Participation certificates are not competition wins. Credentials without a displayed image or individual link are listed as reported on LinkedIn, not independently verified.</p>
   <a className="text-link" href={links.LinkedIn+"details/certifications/"} target="_blank" rel="noopener noreferrer">Explore certifications on LinkedIn ↗</a>
   <style jsx>{`
    .credential-section{scroll-margin-top:100px;margin-top:50px}
