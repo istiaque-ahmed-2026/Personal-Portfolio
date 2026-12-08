@@ -101,3 +101,7 @@ See [Quality and maintenance](docs/phase-05.md). Automated Lighthouse and axe re
 ## Phase 06 / V3
 
 [Portfolio V3 design, verification and rollback](docs/phase-06.md)। এই README আপডেটে নতুন build, browser QA, Lighthouse বা deployment করা হয়নি।
+
+## CraftCycle project showcase
+
+[CraftCycle — Java OOP academic project](https://istiaque-ahmed-portfolio.vercel.app/projects/craftcycle) added using the existing project cards and case-study structure. ULAB CSE 2200 Design Project I, Semester 06; team contribution, Java Swing, CheerpJ and verified live demo. [Project source and documentation](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/CraftCycle). Full browser GUI testing of CraftCycle itself is not independently verified.
