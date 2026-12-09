@@ -1,0 +1,18 @@
+.study { max-width: 68rem; margin: auto; }
+.study section { margin: 3rem 0; }
+.study h2 { margin-bottom: 1rem; }
+.study p, .figure figcaption { line-height: 1.65; max-width: 78ch; }
+.stats, .grid { display: grid; gap: 1rem; }
+.stats { grid-template-columns: repeat(auto-fit,minmax(min(100%,12rem),1fr)); }
+.stats div, .figure { background: var(--white); border: 1px solid var(--border); border-radius: 1rem; padding: clamp(.8rem,2vw,1.4rem); }
+.stats dt, .figure small { color: var(--muted); }
+.stats dd { font-size: clamp(1.35rem,3vw,2rem); margin: .35rem 0 0; font-weight: 700; }
+.grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+.figure { margin: 0; min-width: 0; }
+.figure h3 { margin: 0 0 1rem; }
+.figure img { display: block; width: 100%; height: auto; border-radius: .4rem; background: white; }
+.figure a { display: block; cursor: zoom-in; }
+.figure figcaption { margin-top: .85rem; }
+.figure small { display: block; margin-top: .45rem; }
+.study li { margin: .5rem 0; }
+@media(max-width: 720px) { .grid { grid-template-columns: minmax(0,1fr); } }

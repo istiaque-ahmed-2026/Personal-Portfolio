@@ -1,0 +1,92 @@
+[
+  {
+    "name": "yearly-salary-trend.png",
+    "title": "Annual salary trend",
+    "caption": "The mean dipped from 2020 to 2021 while the median rose. Both climbed from 2021 to 2024 and fell in the available 2025 records. The figure has no exact point labels, so annual percentage changes are unavailable.",
+    "data": "Original records",
+    "cell": 29,
+    "width": 989,
+    "height": 590
+  },
+  {
+    "name": "salary-by-experience.png",
+    "title": "Salary by experience",
+    "caption": "Median annual pay rises across entry, mid-level, senior and executive records. The boxes overlap. The chart hides individual fliers while retaining those salaries in its calculations.",
+    "data": "Original records",
+    "cell": 27,
+    "width": 990,
+    "height": 590
+  },
+  {
+    "name": "salary-by-work-arrangement.png",
+    "title": "Salary by work arrangement",
+    "caption": "Mean annual pay was $159,383 for on-site records, $81,712 for hybrid and $151,286 for fully remote. These groups can differ in role, location and experience.",
+    "data": "Original records",
+    "cell": 28,
+    "width": 790,
+    "height": 490
+  },
+  {
+    "name": "salary-by-company-size.png",
+    "title": "Salary by company size",
+    "caption": "Large employers averaged $159,340, medium employers $157,582 and small employers $87,835. Read the dollar labels. The wedges express each mean as a percentage of the sum of the three means.",
+    "data": "Original records",
+    "cell": 33,
+    "width": 537,
+    "height": 434
+  },
+  {
+    "name": "top-job-titles.png",
+    "title": "Most frequent job titles",
+    "caption": "Data Scientist led with 18,751 records, followed by Software Engineer with 16,948 and Data Engineer with 16,352. The 20 bars count observations in this sample.",
+    "data": "Original records",
+    "cell": 26,
+    "width": 1189,
+    "height": 790
+  },
+  {
+    "name": "salary-by-job-title.png",
+    "title": "Highest mean salaries by title",
+    "caption": "Research Team Lead averaged $450,000. The ranking includes the 20 highest title means and allows titles with a single observation. Group sizes are unavailable in the saved chart.",
+    "data": "Original records",
+    "cell": 25,
+    "width": 1194,
+    "height": 790
+  },
+  {
+    "name": "boxplot-before-cleaning.png",
+    "title": "Before IQR filtering",
+    "caption": "The original four numerical fields have different units. Salary in the reported currency mixes currencies. All compensation comparisons on this page use salary_in_usd.",
+    "data": "Original records",
+    "cell": 14,
+    "width": 1181,
+    "height": 557
+  },
+  {
+    "name": "boxplot-after-cleaning.png",
+    "title": "After first-pass IQR filtering",
+    "caption": "The intersection of four sets of bounds retained 115,591 rows. Filtering year and remote ratio can exclude legitimate categories and change the composition of the sample.",
+    "data": "First-pass subset",
+    "cell": 17,
+    "width": 1209,
+    "height": 557
+  },
+  {
+    "name": "correlation-heatmap.png",
+    "title": "Correlations in the original data",
+    "caption": "USD salary has a Pearson correlation of 0.02 with year and 0.27 with the integer-coded experience field. This cell regenerates category codes from labels rather than using the explicit experience ordering in cell 35. The coefficients depend on that choice.",
+    "data": "Original records",
+    "cell": 36,
+    "width": 750,
+    "height": 646
+  },
+  {
+    "name": "total-salary-company-size.png",
+    "title": "Aggregate salary by company size",
+    "caption": "Medium employers account for 97.3% of summed salaries. A group with more records can have a larger total even when its average is lower.",
+    "data": "Original records",
+    "cell": 32,
+    "width": 543,
+    "height": 471
+  }
+]
