@@ -32,12 +32,12 @@ function Figure({figure}: {figure: typeof figures[number]}) {
 export default function SalaryStudy() {
   return <article className={styles.study}>
     <Link href="/research" className="back">← Research</Link>
-    <header className="page-intro"><span className="eyebrow">Academic group research · Data science</span>
+    <div className="page-intro"><span className="eyebrow">Academic group research · Data science</span>
       <h1>Investigating Salary Patterns Through Exploratory Data Analysis</h1>
       <p>How do role, experience and work arrangement relate to annual pay? A sixth-semester ULAB group study used Python on Kaggle to compare salary distributions and test how outlier rules change the sample.</p>
       <p className="small">Completed coursework · Statistics and Data Analysis</p>
       <a className="text-link" href={resources[0][1]}>GitHub research documentation ↗</a>
-    </header>
+    </div>
     <section><h2>Dataset snapshot</h2><dl className={styles.stats}>{stats.map(([label,value])=><div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl></section>
     <section><h2>Salary over time</h2><Figure figure={figures[0]}/></section>
     <section><h2>Compensation across groups</h2><div className={styles.grid}>{[1,2,3,9].map(i=><Figure key={i} figure={figures[i]}/>)}</div></section>
